@@ -10,7 +10,7 @@ Roguelite及地城探索类游戏与模组的精华。这款以探索为核心�
 
 | 整合包下载地址                                                                            | 加载器 | 支持整合包版本 | 汉化维护状态 |
 | :---------------------------------------------------------------------------------------- | :----- | :------------- | :----------- |
-| [链接](https://www.curseforge.com/minecraft/modpacks/roguelike-adventures-and-dungeons-2) | Forge  | mc1.16.5 1.14  | 1.16维护中，但我不记得之前更到哪了   |
+| [链接](https://www.curseforge.com/minecraft/modpacks/roguelike-adventures-and-dungeons-2) | Forge  | mc1.16.5 1.14  | 摸鱼中 |
 ---
 
 汉化发布：[VM 汉化组官网](https://vmct-cn.top/modpacks/rad2)
